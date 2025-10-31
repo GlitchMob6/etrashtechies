@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Trash Techies</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="font-sans text-gray-800 bg-white">
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-40 backdrop-blur-sm bg-white/80 border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-6 py-2 flex items-center justify-between">
+  <div class="text-sm font-medium text-gray-700 opacity-80">E-Trash Techies</div>
+      <nav class="flex gap-6 items-center">
+        <a href="#home" class="text-sm hover:text-gray-900">Home</a>
+        <a href="#blogs" class="text-sm hover:text-gray-900">Blogs</a>
+        <a href="#about" class="text-sm hover:text-gray-900">About</a>
+        <a href="pledge.html" class="text-sm hover:text-gray-900">Join Us</a>
+      </nav>
+    </div>
+  </header>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Trash Techies</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!--  HERO SECTION -->
+  <section class="relative min-h-screen flex items-center justify-center bg-gray-50 overflow-hidden">
+    <div class="container mx-auto grid grid-cols-2 gap-12 px-10 py-20 items-start relative">
+
+      <!-- Logos at Top Right -->
+      <div class="absolute top-8 right-10 flex space-x-6 z-20">
+        <img src="images/etrash_logo.jpeg" alt="Community Logo" class="h-20 w-auto rounded-xl shadow-md">
+        <img src="images/college_logo.jpeg" alt="College Logo" class="h-20 w-auto rounded-xl shadow-md">
+      </div>
+
+      <!-- LEFT SIDE -->
+      <div class="flex flex-col justify-start">
+        <!-- Background Image Box -->
+        <div
+          class="relative rounded-2xl overflow-hidden shadow-xl h-[300px] flex items-center justify-center"
+          style="background-image: url('images/home.jpeg'); background-size: cover; background-position: center;"
+        >
+          <div class="absolute inset-0 bg-black/40"></div>
+          <h1 class="relative text-5xl font-extrabold text-white z-10 drop-shadow-lg text-center px-6">
+            Reduce. Recycle. Reimagine E-Waste.
+          </h1>
+        </div>
+
+        <p class="mt-8 text-gray-700 text-lg leading-relaxed">
+          E-waste is a growing concern in today's digital age. With the rapid advancement of technology, discarded electronic devices are piling up, causing significant environmental and health issues. Proper e-waste management involves recycling, reusing, and responsibly disposing of electronic items to minimize their impact on the planet.  </p>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="flex flex-col items-center justify-start w-full mt-16">
+        <!-- Two Tips Boxes -->
+        <div class="flex flex-col space-y-6 w-full">
+
+          <!-- Tip Box 1 -->
+          <div
+            class="relative rounded-2xl p-6 shadow-2xl h-[180px] overflow-hidden flex items-center justify-center text-white text-xl font-semibold text-center"
+            style="background-image: url('images/backgroundhome.jpg'); background-size: cover; background-position: center;"
+          >
+            <div class="absolute inset-0 bg-black/40"></div>
+            <span id="tip-box-1" class="relative z-10 px-4 opacity-0 transition-opacity duration-1000"></span>
+          </div>
+
+          <!-- Tip Box 2 -->
+          <div
+            class="relative rounded-2xl p-6 shadow-2xl h-[180px] overflow-hidden flex items-center justify-center text-white text-xl font-semibold text-center"
+            style="background-image: url('images/backgroundhome.jpg'); background-size: cover; background-position: center;"
+          >
+            <div class="absolute inset-0 bg-black/40"></div>
+            <span id="tip-box-2" class="relative z-10 px-4 opacity-0 transition-opacity duration-1000"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!--  JOIN THE MOVEMENT SECTION -->
+<section class="bg-green-50 py-20 px-8">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+    <!-- LEFT: Join the Movement -->
+    <div class="bg-white rounded-2xl shadow-xl p-10 border border-green-100">
+      <h2 class="text-4xl font-bold text-green-700 mb-4">Join the Movement ♻️</h2>
+      <p class="text-gray-700 text-lg leading-relaxed mb-6">
+        Every small action makes a big impact. Become part of the change by supporting sustainable e-waste management in your community.
+      </p>
+      <ul class="list-disc ml-5 text-gray-600 space-y-2">
+        <li>Volunteer at e-waste drives</li>
+        <li>Spread awareness on campus or in your neighborhood</li>
+        <li>Share your creative reuse projects</li>
+      </ul>
+      <a
+        href="pledge.html"
+        id="getInvolvedBtn"
+        class="mt-8 inline-block bg-green-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-green-700 transition"
+      >
+        Get Involved
+      </a>
+      
+    </div>
+
+    <!-- RIGHT: Collection Drive Box -->
+    <div class="relative rounded-2xl overflow-hidden shadow-xl h-[300px] flex flex-col justify-center items-center text-white text-center"
+      style="background-image: url('images/home2.jpeg'); background-size: cover; background-position: center;">
+      <div class="absolute inset-0 bg-black/50"></div>
+      <div class="relative z-10 p-6">
+        <h3 class="text-3xl font-bold mb-4">Upcoming Collection Drives</h3>
+        <p class="text-lg mb-6">Drop off your unused gadgets and devices at our upcoming events and help build a cleaner future.</p>
+        <div id="drive-tips" class="text-xl font-semibold opacity-0 transition-opacity duration-1000"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ✅ SCRIPT FOR CHANGING DRIVE TIPS -->
+<script>
+  const driveTips = [
+    "Next Drive: Coming Soon! 🌿",
+    "Remember to back up your data before donating devices 💾",
+    "We accept phones, laptops, chargers, and cables 🔌",
+    "Old doesn’t mean useless — recycle smart! ♻️"
+  ];
+
+  let i3 = 0;
+  const driveEl = document.getElementById("drive-tips");
+
+  function fadeUpdateDrive(el, text) {
+    el.style.opacity = 0;
+    setTimeout(() => {
+      el.textContent = text;
+      el.style.opacity = 1;
+    }, 1000);
+  }
+
+  function updateDrive() {
+    fadeUpdateDrive(driveEl, driveTips[i3]);
+    i3 = (i3 + 1) % driveTips.length;
+  }
+
+  updateDrive();
+  setInterval(updateDrive, 4000);
+</script>
+<!-- ✅ JOIN FORM POPUP -->
+<div id="joinPopup" class="fixed inset-0 bg-black/60 hidden items-center justify-center z-50">
+  <div class="bg-white rounded-2xl shadow-2xl p-10 w-[420px] text-center relative">
+    <button onclick="closePopup()" class="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-2xl">&times;</button>
+    <h3 class="text-3xl font-bold text-green-700 mb-4">Join the Movement</h3>
+    <p class="text-gray-600 mb-6 text-sm">Be part of our e-waste sustainability efforts! Share your details below.</p>
+
+    <form id="joinForm" class="space-y-4">
+      <div>
+        <label class="block text-sm font-medium text-gray-700">Full name</label>
+        <input type="text" id="j_name" placeholder="Full Name" class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-400 outline-none" required>
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700">Email</label>
+        <input type="email" id="j_email" placeholder="Email Address" class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-400 outline-none" required>
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700">Phone (optional)</label>
+        <input type="tel" id="j_phone" placeholder="Phone Number" class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-400 outline-none">
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700">Target date to complete pledge (optional)</label>
+        <input type="date" id="j_target" class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-green-400 outline-none">
+      </div>
+      <div class="flex items-start gap-3">
+        <input type="checkbox" id="j_pledgeCheck" class="mt-1 w-4 h-4" />
+        <label for="j_pledgeCheck" class="text-gray-700">I pledge that I will not improperly dispose of e-waste and will recycle/reuse responsibly by my target date.</label>
+      </div>
+      <button type="submit" class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition font-semibold">Submit</button>
+    </form>
+
+    <p id="thanksMsg" class="hidden text-green-700 font-semibold mt-4">✅ Thank you! Your pledge has been recorded — we may contact you with updates.</p>
+  </div>
+</div>
+
+<!-- ✅ SCRIPT FOR POPUP -->
+<script>
+  const popup = document.getElementById('joinPopup');
+  const form = document.getElementById('joinForm');
+  const thanks = document.getElementById('thanksMsg');
+
+  // Open popup
+  document.querySelector('button.bg-green-600').addEventListener('click', () => {
+    popup.classList.remove('hidden');
+    popup.classList.add('flex');
+  });
+
+  // Close popup
+  function closePopup() {
+    popup.classList.add('hidden');
+    popup.classList.remove('flex');
+  }
+
+  // Form submission effect
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    form.classList.add('hidden');
+    thanks.classList.remove('hidden');
+    setTimeout(closePopup, 2000);
+  });
+</script>
+
+  <!-- ✅ BLOG SECTION -->
+  <section id="blogs" class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-8">
+      <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Our Blog</h2>
+
+      <div class="grid grid-cols-3 gap-10">
+        <!-- Blog 1 -->
+        <a href="blog1.html" class="group block rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition">
+          <img src="images/blog1.1.jpg" alt="Blog 1" class="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="p-6 bg-gray-50">
+            <h3 class="text-xl font-semibold mb-2 text-gray-800 group-hover:text-green-700">Survey at KBTCOE!</h3>
+            <p class="text-gray-600">E-Trash Techies explored how KBTCOE labs manage e-waste through a sustainability-focused survey that strengthened both environmental awareness and student confidence.</p>
+          </div>
+        </a>
+
+        <!-- Blog 2 -->
+        <a href="blog2.html" class="group block rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition">
+          <img src="images/group2.jpeg" alt="Blog 2" class="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="p-6 bg-gray-50">
+            <h3 class="text-xl font-semibold mb-2 text-gray-800 group-hover:text-green-700">Awareness Drive at Golf Club!</h3>
+            <p class="text-gray-600">E-Trash Techies conducted an awareness drive at Golf Club Ground, Nashik,
+    engaging joggers and citizens in conversations about the importance of e-waste management.
+    </p>
+          </div>
+        </a>
+
+        <!-- Blog 3 -->
+        <a href="blog3.html" class="group block rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition">
+          <img src="images/etrash1.jpeg" alt="Blog 3" class="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div class="p-6 bg-gray-50">
+            <h3 class="text-xl font-semibold mb-2 text-gray-800 group-hover:text-green-700">Collection drive in Campus!</h3>
+            <p class="text-gray-600">A three-day campus-wide initiative by E-Trash Techies that collected over 15 kg of electronic waste 
+    at KBTCOE’s Four Square. The drive provided a responsible recycling platform in collaboration with Yi, 
+    promoting sustainability and awareness among students and faculty.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ SCRIPT FOR TIPS -->
+  <script>
+    const tips1 = [
+      "Find authorized e-waste recycling centers nearby.",
+      "Separate batteries before disposal.",
+      "Donate or repurpose working electronics.",
+      "Avoid dumping e-waste in landfills."
+    ];
+
+    const tips2 = [
+      "Unplug old devices to save energy.",
+      "Recycle cables and chargers properly.",
+      "Sell unused gadgets for reuse.",
+      "Support community e-waste drives."
+    ];
+
+    let i1 = 0, i2 = 0;
+    const tip1 = document.getElementById("tip-box-1");
+    const tip2 = document.getElementById("tip-box-2");
+
+    function fadeUpdate(el, text) {
+      el.style.opacity = 0;
+      setTimeout(() => {
+        el.textContent = text;
+        el.style.opacity = 1;
+      }, 1000);
+    }
+
+    function updateTips() {
+      fadeUpdate(tip1, tips1[i1]);
+      fadeUpdate(tip2, tips2[i2]);
+      i1 = (i1 + 1) % tips1.length;
+      i2 = (i2 + 1) % tips2.length;
+    }
+
+    updateTips();
+    setInterval(updateTips, 4000);
+  </script>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gradient-to-b from-white to-gray-50">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl font-bold">About E-Trash Techies</h2>
+        <p class="mt-4 text-gray-700">E-Trash Techies is a group of Community Engagement subject under Computer Engineering at KBTCOE, Nashik. We aim to reduce e-waste and recylce it in a proper manner so as to have sustainability in future generation. Some takeaways are as follows:</p>
+        <ul class="mt-6 space-y-3 text-gray-700">
+          <li>• Organize your waste in three parts: Dry, Wet and Electronical</li>
+          <li>• When acheived an ample quantity, proceed with recycling process</li>
+          <li>• Aware more to more!</li>
+        </ul>
+      </div>
+      <div>
+        <section 
+  id="impact"
+  
+
+>
+<img src="images/group.jpeg" alt="">
+</section>
+  <!-- Footer -->
+  <footer class="border-t mt-12 py-8">
+    <div class="max-w-6xl mx-auto px-6 flex items-center justify-between text-sm text-gray-600">
+  <div>© 2025 E-Trash Techies</div>
+      <div><a href="https://www.instagram.com/e_trash_techies" target="_blank" class="hover:underline">@e_trash_techies</a></div>
+    </div>
+  </footer>
+</body>
+</html>
+
